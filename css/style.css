@@ -1,0 +1,64 @@
+.f-n {
+    font-family: 'Nunito Sans', sans-serif;
+}
+
+.bg-green {
+    background: linear-gradient(135deg, #43e97b 0%, #38f9d7 100%);
+}
+
+.bg-blue {
+    background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
+}
+
+.btn {
+    padding: 15px 30px;
+    border-radius: 8px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    cursor: pointer;
+    border: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    transition: all 0.3s ease;
+}
+
+.btn-b-b {
+    background-color: #2d3748;
+    color: white;
+}
+
+.btn-b-b:hover {
+    background-color: #1a202c;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.btn-b-g {
+    background-color: #48bb78;
+    color: white;
+}
+
+.btn-b-g:hover {
+    background-color: #38a169;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.b-i {
+    width: 20px;
+    height: 20px;
+}
+
+/* Slide positioning */
+.slide:nth-child(1).active ~ .slide:nth-child(n+2) {
+    transform: translateY(100%);
+}
+
+.slide:nth-child(2).active ~ .slide:nth-child(n+3) {
+    transform: translateY(100%);
+}
+
+.slide:nth-child(3).active ~ .slide:nth-child(n+4) {
+    transform: translateY(100%);
+}

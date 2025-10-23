@@ -4,51 +4,96 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>AI HUB</title>
-    <link href="https://cdn.jsdelivr.net/npm/daisyui@4.7.2/dist/full.min.css" rel="stylesheet" type="text/css" />
-    <script src="https://cdn.tailwindcss.com"></script>
+    <title>Cenergistic Products</title>
+    <link rel="stylesheet" href="./css/layout.css">
+    <link rel="stylesheet" href="./css/style.css">
+    <link rel="stylesheet" href="./css/mobile.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&display=swap"
+        rel="stylesheet">
 </head>
 
-<body>
-    <header class="space-y-10">
-        <h1 class="text-[45px] font-bold text-[#111111] text-center">AI Universe Hub</h1>
-        <div class="text-center">
-            <button onclick="sortByDate()"
-                class="btn text-white text-[20px] font-semibold bg-[#EB5757] text-center border-none items-center hover:bg-orange-600">Sort
-                By
-                Date</button>
-        </div>
-    </header>
+<body class="body f-n">
 
-    <main>
-        <section>
-            <div id="selected-Container" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 p-6 gap-8">
-            </div>
-            <div id="show-all-div" class="text-center hidden">
-                <button onclick="seeAll()"
-                    class="btn text-white text-[20px] font-semibold bg-[#EB5757] text-center border-none items-center hover:bg-orange-600">
-                    See More
-                </button>
-            </div>
-            </div>
-        </section>
-    </main>
-    <div id="modal content">
-        <dialog id="my_modal_5" class="modal modal-bottom sm:modal-middle">
-            <div class="modal-box">
-                <h3 class="font-bold text-lg">Hello!</h3>
-                <p class="py-4">Press ESC key or click the button below to close</p>
-                <div class="modal-action">
-                    <form method="dialog">
-                        <!-- if there is a button in form, it will close the modal -->
-                        <button class="btn">Close</button>
-                    </form>
+    <main class="main-container">
+        <div class="bg-green slide active">
+            <div class="div-flex mx-auto t-w d-w">
+                <img src="./images/771884120-iphone-executive-001 1.png" alt="Cenergistic Executive">
+                <div class="right">
+                    <img src="./images/Screenshot-2025-07-15-at-1.31.27 PM 1.png" alt="Executive Logo">
+                    <h3 class="h-p">
+                        Cenergistic Executive
+                    </h3>
+                    <p class="p-pb">Cenergistic Executive provides your stakeholders with a window to view sustainable
+                        energy savings across the entire portfolio, with one-touch access to current energy and sustainability data for every facility
+                        monitored.</p>
+                    <button class="button-flex btn btn-b-b">
+                        <img class="b-i" src="./images/Vector.png" alt="">
+                        Learn More
+                    </button>
                 </div>
             </div>
-        </dialog>
-    </div>
+        </div>
+        
+        <div class="bg-blue slide">
+            <div class="div-flex mx-auto t-w d-w p-tb f-g">
+                <img src="./images/GreenX-Laptop-003 1.png" alt="Cenergistic Green">
+                <div class="right">
+                    <img src="./images/Screenshot-2025-07-15-at-2.08.05 PM 1.png" alt="Green Logo">
+                    <h3 class="h-p">
+                        Cenergistic Green
+                    </h3>
+                    <p class="p-pb">Available as a mobile app and on your PC, Cenergistic GreenX tracks your utility
+                        meters, interval meters and EMS data to pinpoint energy savings opportunities.</p>
+                    <button class="button-flex btn btn-b-g">
+                        <img class="b-i" src="./images/Vector.png" alt="">
+                        Learn More
+                    </button>
+                </div>
+            </div>
+        </div>
+        
+        <div class="bg-green slide">
+            <div class="div-flex mx-auto t-w d-w p-tb f-s">
+                <img src="./images/Simulate-Screen-002 1.png" alt="Cenergistic Simulate">
+                <div class="right">
+                    <img src="./images/Screenshot-2025-07-15-at-2.10.10 PM 1.png" alt="Simulate Logo">
+                    <h3 class="h-p">
+                        Cenergistic Simulate
+                    </h3>
+                    <p class="p-pb">Our advanced simulation tool allows your team to calibrate facilities-based energy
+                        models around a variety of scenarios, quickly, efficiently and accurately, so you can make more informed building decisions.</p>
+                    <button class="button-flex btn btn-b-b">
+                        <img class="b-i" src="./images/Vector.png" alt="">
+                        Learn More
+                    </button>
+                </div>
+            </div>
+        </div>
+        
+        <div class="bg-blue slide">
+            <div class="div-flex mx-auto t-w d-w p-tb f-m">
+                <img src="./images/Measure-Laptop-004 1.png" alt="Cenergistic Measure">
+                <div class="right">
+                    <img src="./images/Screenshot-2025-07-15-at-2.17.36 PM 1.png" alt="Measure Logo">
+                    <h3 class="h-p">
+                        Cenergistic Measure
+                    </h3>
+                    <p class="p-pb">An advanced yet intuitive energy accounting software tool that allows your team to
+                        visualize and validate your energy program's performance without any specialized training or certifications.
+                    </p>
+                    <button class="button-flex btn btn-b-g">
+                        <img class="b-i" src="./images/Vector.png" alt="">
+                        Learn More
+                    </button>
+                </div>
+            </div>
+        </div>
+    </main>
 
-    <script src="./script.js"></script>
+    <script src="./js/slider.js"></script>
 </body>
 
 </html>
